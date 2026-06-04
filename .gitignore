@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Claude
+.claude/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
